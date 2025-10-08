@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet"  type="text/css" href="assets/css/style.css">
+    <title>Calculadora de Amassamento</title>
+</head>
+<body>
+  
+        <nav class="cabecalho">
+            <label class="title">CALCULADORA DE AMASSAMENTO POR PULVERIZADORES AGRÍCOLAS</label>
+        </nav> 
+        <div id="container" form="inputArea">
+                <div class="label-input">
+                    <h4 class="frase" >Informações da Propriedade</h4>
+                    <label class="label"> Área Cultivada (ha)</label>
+                    <input id="areaPropriedade" class="inputs" name="areaPropriedade1" type="number" value="0">
+                    <label id="validaArea" class="validacoes">*Valor Informado é Inválido</label>
+                    <label class="label"> Tamanho Médio do Tiro (m)</label>
+                    <input id="tiroMedio" class="inputs" type="number" value="0">
+                    <label id="validaTiro" class="validacoes">*Valor Informado é Inválido</label>
+                </div>
+                
+                <div class="label-input">
+                    <h4 class="frase">Informações do Autopropelido</h4>
+                    <label class="label"> Largura da Barra (m)</label>
+                    <input id="larguraBarra" class="inputs" type="number" value="0">
+                    <label id="validaBarra" class="validacoes">*Valor Informado é Inválido</label>
+                    <label class="label"> Bitola do Pneu (cm)</label>
+                    <input id="bitola" class="inputs" type="number" value="0">
+                    <label id="validaBitola" class="validacoes">*Valor Informado é Inválido</label>
+                </div>
+                
+                <div class="label-input">
+                    <h4 class="frase">Informações da Lavoura</h4>
+                    <label class="label"> Estimativa de Produtividade (sc/ha)</label>
+                    <input id="producao" class="inputs" type="number" value="0">
+                    <label id="validaEstimativa" class="validacoes">*Valor Informado é Inválido</label>
+                    <label class="label"> Valor Atual da Saca (R$)</label>
+                    <input id="valorSaca" class="inputs" type="number" value="0">
+                    <label id="validaValor" class="validacoes">*Valor Informado é Inválido</label>
+                    <button id="btn1" onclick="resultadoCalculo()" class="btn btn-primary">Calcular</button>
+                    <button id="btnReset" onclick="reset()" class="btn btn-primary">Limpar Valores</button>
+                </div>
+            
+            
+        </div>
+        <div id="container2">
+            <div  class="label-input">
+            <br /> <br /> <br />
+            <label class="label">Área Coberta por Passada pelo Autopropelido (ha) </label>
+            <div class="label" id="rendimento" >  </div>
+            <br />
+            <label class="label">Total de Área Amassada (ha)</label>
+            <div class="label" id="totalAmassada">  </div>
+            <br />
+            <label class="label">Percentual de Área Amassada (%)</label>
+            <div class="label" id="percentualAmassada">  </div>
+            <br />
+            <label class="label">Total de Sacas Amassadas (sc)</label>
+            <div class="label" id="sacasAmassadas" >  </div>
+            <br />
+            <label class="label">Estimativa de Prejuízo (R$)</label>
+            <div class="label" id="prejuizoTotal">  </div>
+            <br />
+            <label class="label">Prejuízo por Hectare (R$/ha)</label>
+            <div class="label" id="prejuizoHectare">  </div> 
+            <br />
+            <button id="btn2" onclick="calcularNovamente()" class="btn btn-primary">Calcular Novamente</button>
+            <br /> <br /> <br />
+            </div>
+          
+        </div>
+    
+        <footer class="footer">
+            <ul class="contact_list_horizontal  text-center bg-footer ">
+                    <label>Desenvolvido por Roberto Junior - FarmTools</label>
+                    <br>
+                    <div class="tag-a">
+                        <a class="bg-footer" href="https://www.linkedin.com/in/roberto-j%C3%BAnior-6267b2193/" target="_blank">LinkedIn</a>
+                        <a class="bg-footer" href="https://github.com/robertojunior1202" target="_blank">GitHub</a>
+                        <a class="bg-footer" href="https://api.whatsapp.com/send?phone=5544999964948" target="_blank">WhatsApp</a>
+                    </div>
+            </ul>
+        </footer>
+    <script src="assets/js/script.js" defer></script>
+</body>
+</html>
